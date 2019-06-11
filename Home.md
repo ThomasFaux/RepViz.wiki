@@ -57,17 +57,4 @@ RepViz::RepViz(region = region,
 
 Bellow is the output of the visualization. The two upper panels show the different replicates within each group,with the number of panels depending on the number of groups. The third panel shows the group averages. The fourth panel visualizes the genomic regions specified in the BED file, whereas The lowest panel shows the genomic track.
 
-```{r plot_plot,fig.height=10,fig.width=7,prompt=FALSE, echo=FALSE}
-region <- GRanges("chr12:110938000-110940000")
-RepViz::RepViz(region = region,
-    genome = "hg19",
-    BAM = "BAM_input.csv",
-    BED = "BED_input.csv",
-    avgTrack = TRUE,
-    geneTrack = TRUE,
-    verbose = FALSE,
-    cex=1)
 
-
-
-```
