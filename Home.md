@@ -20,16 +20,27 @@ BAM_table <- read.table(system.file("extdata","BAM_input.csv", package = "RepViz
 colnames(BAM_table) <- c("bam file","group")
 ```
 |bam file	|group|
+|---------------|------|
 |rep1_1.bam	|NORMAL|
+|---------------|------|
 |rep2_1.bam	|NORMAL|
+|---------------|------|
 |rep3_1.bam	|NORMAL|
+|---------------|------|
 |rep4_1.bam	|NORMAL|
+|---------------|------|
 |rep5_1.bam	|NORMAL|
+|---------------|------|
 |rep1_2.bam	|TUMOR|
+|---------------|------|
 |rep2_2.bam	|TUMOR|
+|---------------|------|
 |rep3_2.bam	|TUMOR|
+|---------------|------|
 |rep4_2.bam	|TUMOR|
+|---------------|------|
 |rep5_2.bam	|TUMOR|
+|---------------|------|
 
 Below is  an example of the BED_input.csv containing two columns; the path to the BED file and the name that will appear in the legend. For the purpose of this example the file contains only one line, but it can contain multiple lines.
 
