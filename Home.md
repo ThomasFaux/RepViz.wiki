@@ -42,6 +42,7 @@ colnames(BED_table) <- c("bed file","Legend")
 |bed file|	Legend|
 |----------|------------|
 |consensus.bed|	MACS|
+
 Note that the corresponding BAI files need to be present in the same folder with the BAM files. A BAI file is the index file of the BAM file. It takes the same name as the BAM file with an added suffix ".bai".
 
 ```{r bam files, echo=FALSE}
