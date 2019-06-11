@@ -57,4 +57,4 @@ RepViz::RepViz(region = region,
 
 Bellow is the output of the visualization. The two upper panels show the different replicates within each group,with the number of panels depending on the number of groups. The third panel shows the group averages. The fourth panel visualizes the genomic regions specified in the BED file, whereas The lowest panel shows the genomic track.
 
-
+![wiki](https://user-images.githubusercontent.com/7881032/59261095-8300a380-8c45-11e9-8605-bf1166b05fe9.png)
