@@ -38,9 +38,10 @@ Below is  an example of the BED_input.csv containing two columns; the path to th
 ```{r input BED, echo=FALSE}
 BED_table <- read.table(system.file("extdata","BED_input.csv", package = "RepViz"), sep = ",")
 colnames(BED_table) <- c("bed file","Legend")
-knitr::kable(BED_table)
 ```
-
+|bed file|	Legend|
+|----------|------------|
+|consensus.bed|	MACS|
 Note that the corresponding BAI files need to be present in the same folder with the BAM files. A BAI file is the index file of the BAM file. It takes the same name as the BAM file with an added suffix ".bai".
 
 ```{r bam files, echo=FALSE}
